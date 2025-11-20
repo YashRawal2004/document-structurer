@@ -7,6 +7,8 @@ from typing import List, Optional
 from pypdf import PdfReader
 import io
 
+import utils.transport
+import utils.session
 # --- 1. Data Schema Configuration ---
 class DataPoint(BaseModel):
     """
